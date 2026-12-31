@@ -1,0 +1,12 @@
+AI-assisted development prompts used for this project:
+
+1. Develop a complete Python Streamlit Water Bill Payment Tracker.
+2. Use SQLite and name the database exactly waterbill.db.
+3. Implement incremental slab-based water bill calculation.
+4. Add CRUD operations and duplicate Consumer Number validation.
+5. Implement PAID, UNPAID, and OVERDUE status logic.
+6. Build a dashboard with summary cards and payment charts.
+7. Create Add, View, Manage, and Search interface sections.
+8. Add clear validation and success/error feedback.
+9. Document installation, execution, database design, and testing.
+10. Create automated tests for billing and database operations.
